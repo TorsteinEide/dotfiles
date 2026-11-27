@@ -2,6 +2,8 @@
 
 source "./colors.sh"
 
+export WALLPAPER="wallpapers/bladerunner.png"
+
 # Standard colors
 export GREEN="$GREEN"
 export YELLOW="$YELLOW"

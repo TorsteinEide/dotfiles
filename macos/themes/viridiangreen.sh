@@ -2,6 +2,8 @@
 
 source "./colors.sh"
 
+export WALLPAPER="wallpapers/viridiangreen.jpg"
+
 # Standard colors
 export GREEN="$GREEN"
 export YELLOW="$YELLOW"

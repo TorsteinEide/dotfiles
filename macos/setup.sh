@@ -7,34 +7,6 @@ ask() {
   esac
 }
 
-change_wallpaper() {
-  osascript -e "tell application \"System Events\" to set picture of every desktop to POSIX file \"$1\""
-}
-
-# Wallpaper selection
-select_theme() {
-  echo "Choose wallpaper: bladerunner, blue, wave"
-  read -p "Enter your wallpaper: " choice
-
-  case "$choice" in # Convert input to lowercase for easier matching
-  bladerunner | br)
-    wallpaper="br2049.png"
-    active_color="0xffFF6B66"   # Neon pink/orange (Blade Runner vibe)
-    inactive_color="0xff494d64" # Dark blue-gray
-    ;;
-  *)
-    echo "Invalid choice. Available: bladerunner (br), blue, wave (jpwave)"
-    return 1
-    ;;
-  esac
-
-  change_wallpaper "$(pwd)/wallpapers/$wallpaper"
-  borders active_color="$active_color" inactive_color="$inactive_color" width=15.0
-
-}
-
-select_theme
-
 # Create symbolic links for configuration
 mkdir -p ~/.config
 ask "Install Homebrew?" && /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
