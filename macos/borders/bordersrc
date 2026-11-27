@@ -1,0 +1,11 @@
+#!/bin/bash
+
+source "$HOME/.config/macos/theme.sh"
+
+options=(
+    active_color="$ACTIVE_COLOR"
+    inactive_color="$INACTIVE_DEFAULT_COLOR"
+    width=9
+)
+
+borders "${options[@]}"
