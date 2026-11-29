@@ -1,8 +1,8 @@
 #!/bin/sh
 
-source "./colors.sh"
+. "$HOME/.config/colors.sh"
 
-export WALLPAPER="wallpapers/viridiangreen.jpg"
+export WALLPAPER="viridiangreen.jpg"
 
 # Standard colors
 export GREEN="$GREEN"

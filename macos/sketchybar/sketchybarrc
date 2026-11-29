@@ -1,6 +1,6 @@
 # https://github.com/FelixKratz/dotfiles
 
-. "$CONFIG_DIR/../theme.sh"
+. "$HOME/.config/theme.sh"
 
 PLUGIN_DIR="$CONFIG_DIR/plugins"
 

@@ -1,7 +1,7 @@
 #!/bin/sh
 
-CONFIG_DIR="$HOME/.config/macos"
-THEMES_DIR="$CONFIG_DIR/themes"
+CONFIG_DIR="$HOME/.config"
+THEMES_DIR="$(pwd)/themes"
 
 CURRENT_THEME=$(basename "$(readlink "$CONFIG_DIR/theme.sh")" .sh)
 CURRENT_THEME=${CURRENT_THEME:-None}
@@ -28,17 +28,22 @@ done | sort | fzf \
 [ -z "$THEME" ] && exit 0
 
 ln -sfn "$THEMES_DIR/$THEME.sh" "$CONFIG_DIR/theme.sh" || exit 1
+ln -sfn "$THEMES_DIR/colors.sh" "$CONFIG_DIR/colors.sh" || exit 1
+
+. "$CONFIG_DIR/theme.sh" || exit 1
 
 #reload sketchybar
 sketchybar --reload
 
 #reload borders
-borders active_color="$ACTIVE_BORDER_COLOR" \
-        inactive_color="$INACTIVE_BORDER_COLOR"
+borders active_color="$ACTIVE_COLOR" \
+        inactive_color="$INACTIVE_DEFAULT_COLOR"
 
-#set new wallpaper
-if [ -n "$WALLPAPER" ] && [ -f "$WALLPAPER" ]; then
-    change_wallpaper "$WALLPAPER"
+# Set new wallpaper
+if [ -n "$WALLPAPER" ] && [ -f "$CONFIG_DIR/wallpapers/$WALLPAPER" ]; then
+    change_wallpaper "$CONFIG_DIR/wallpapers/$WALLPAPER"
+else
+    echo "Wallpaper not found: $CONFIG_DIR/wallpapers/$WALLPAPER"
 fi
 
 echo "Switched theme to $THEME"

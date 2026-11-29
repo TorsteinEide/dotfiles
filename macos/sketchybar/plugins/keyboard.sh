@@ -3,7 +3,7 @@
 CONFIG_DIR="$HOME/.config/sketchybar"
 PLUGIN_DIR="$CONFIG_DIR/plugins"
 
-source "$CONFIG_DIR/../theme.sh"
+. "$HOME/.config/theme.sh"
 
 KEYBOARD_ACTIVE_COLOR="${ACTIVE_COLOR:-0xff40826d}"
 KEYBOARD_INACTIVE_COLOR="${INACTIVE_DEFAULT_COLOR:-0x332f343f}"

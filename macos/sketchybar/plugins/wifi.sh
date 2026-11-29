@@ -1,6 +1,6 @@
 #!/bin/sh
 
-source "$CONFIG_DIR/../theme.sh" # Loads all defined colors
+. "$HOME/.config/theme.sh"
 
 IP_ADDRESS=$(scutil --nwi | grep address | sed 's/.*://' | tr -d ' ' | head -1)
 IS_VPN=$(scutil --nwi | grep -m1 'utun' | awk '{ print $1 }')

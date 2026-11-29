@@ -1,6 +1,6 @@
 #!/bin/bash
 
-source "$HOME/.config/macos/theme.sh"
+source "$HOME/.config/theme.sh"
 
 options=(
     active_color="$ACTIVE_COLOR"

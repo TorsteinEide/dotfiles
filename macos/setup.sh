@@ -14,8 +14,8 @@ ask "Install packages from the Brewfile?" && brew bundle --file Brewfile
 
 [ ! -e ~/.config/aerospace.toml ] && ln -s "$(pwd)/aerospace/.aerospace.toml" ~/.aerospace.toml
 [ ! -e ~/.config/nvim ] && ln -s "$(pwd)/nvim" ~/.config/nvim
-[ ! -e ~/.config/sketchybar/ ] && ln -s "$(pwd)/sketchybar" ~/.config/sketchybar/
-[ ! -e ~/.config/borders/ ] && ln -s "$(pwd)/borders" ~/.config/borders/
-[ ! -e ~/.config/tmux/ ] && ln -s "$(pwd)/tmux" ~/.config/tmux/
+[ ! -e ~/.config/sketchybar/ ] && ln -s "$(pwd)/sketchybar" ~/.config/sketchybar
+[ ! -e ~/.config/borders/ ] && ln -s "$(pwd)/borders" ~/.config/borders
+[ ! -e ~/.config/tmux/ ] && ln -s "$(pwd)/tmux" ~/.config/tmux
 [ ! -e ~/Library/Application\ Support/com.mitchellh.ghostty/config ] &&
   ln -s "$(pwd)/ghostty/config" ~/Library/Application\ Support/com.mitchellh.ghostty/config

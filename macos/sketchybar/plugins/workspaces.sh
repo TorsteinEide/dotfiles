@@ -1,4 +1,4 @@
-source "$CONFIG_DIR/../theme.sh"
+. "$HOME/.config/theme.sh"
 source "$CONFIG_DIR/plugins/workspace-helpers.sh"
 
 ##### Adding AeroSpace Workspace Indicators #####

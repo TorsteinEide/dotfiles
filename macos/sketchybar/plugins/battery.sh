@@ -1,6 +1,6 @@
 #!/bin/sh
 
-source "$CONFIG_DIR/../theme.sh"
+. "$HOME/.config/theme.sh"
 
 PERCENTAGE="$(pmset -g batt | grep -Eo "\d+%" | cut -d% -f1)"
 CHARGING="$(pmset -g batt | grep 'AC Power')"

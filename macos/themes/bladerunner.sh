@@ -1,8 +1,8 @@
 #!/bin/sh
 
-source "./colors.sh"
+. "$HOME/.config/colors.sh"
 
-export WALLPAPER="wallpapers/bladerunner.png"
+export WALLPAPER="bladerunner.png"
 
 # Standard colors
 export GREEN="$GREEN"

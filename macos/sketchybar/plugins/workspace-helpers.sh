@@ -1,4 +1,4 @@
-source "$CONFIG_DIR/../theme.sh"
+. "$HOME/.config/theme.sh"
 
 workspace_icon() {
   case "$1" in
